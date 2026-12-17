@@ -153,3 +153,5 @@ Team Assignment 1 — Customer & Marketing Analytics, Bologna Business School (2
 ## Team
 
 Ece Selin Kavakli, Akosua Ayewa Ofori-Karikari, Emily Norris, Jacopo Pecchini
+
+My role: I wrote the Python code for the analysis.

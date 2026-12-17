@@ -149,3 +149,7 @@ independently.
 ## Course context
 
 Team Assignment 1 — Customer & Marketing Analytics, Bologna Business School (2026).
+
+## Team
+
+Ece Selin Kavakli, Akosua Ayewa Ofori-Karikari, Emily Norris, Jacopo Pecchini
